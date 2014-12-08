@@ -1,4 +1,6 @@
-A rough pass at defining how [XExtensionItem]() parameters could theoretically map to Tumblr API post fields. The target audience for this would be an application developer who wants to ensure that their integration with the Tumblr iOS share extension works as expected.
+A rough pass at defining how [XExtensionItem]() parameters could theoretically map to Tumblr post fields. 
+
+This would be useful to application developers who want to ensure that they’re structuring the data being passing to the Tumblr iOS share extension in a way that the extension expects it. 
 
 ## All posts
 
