@@ -84,7 +84,7 @@ This would be useful to application developers who want to ensure that they’re
     </tr>    
     <tr>
         <td>caption</td>
-        <td>`caption`</td>
+        <td>`attributedContentText`</td>
     </tr>
 </table>
 
@@ -101,7 +101,7 @@ This would be useful to application developers who want to ensure that they’re
     </tr>       
     <tr>
         <td>caption</td>
-        <td>`caption`</td>
+        <td>`attributedContentText`</td>
     </tr>
 </table>
 
