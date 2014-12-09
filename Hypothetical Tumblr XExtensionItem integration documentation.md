@@ -107,7 +107,7 @@ This would be useful to application developers who want to ensure that they’re
 
 ## Could be supported using custom parameters
 
-* Custom URL slug
+* Suggested custom URL slug
 * Post type (for apps that specifically only want to create posts of a certain type)
-* Post to Twitter (yes/no)
-* Post to Facebook (yes/no)
+* Shareable to Twitter (yes/no)
+* Shareable to Facebook (yes/no)
