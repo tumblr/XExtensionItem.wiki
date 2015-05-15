@@ -29,7 +29,7 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>title</td>
-        <td>`attributedTitle`</td>
+        <td>`title`</td>
     </tr>
     <tr>
         <td>body</td>
@@ -59,11 +59,11 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>title</td>
-        <td>`attributedTitle`</td>
+        <td>`title`</td>
     </tr>
     <tr>
         <td>URL</td>
-        <td>`attachments` or `contentURL`</td>
+        <td>`attachments`</td>
     </tr>
     <tr>
         <td>description</td>
@@ -80,7 +80,7 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>photo</td>
-        <td>`attachments` or `imageURL`</td>
+        <td>`attachments`</td>
     </tr>    
     <tr>
         <td>caption</td>
@@ -104,10 +104,3 @@ This would be useful to application developers who want to ensure that they’re
         <td>`attributedContentText`</td>
     </tr>
 </table>
-
-## Could be supported using custom parameters
-
-* Suggested custom URL slug
-* Post type (for apps that specifically only want to create posts of a certain type)
-* Shareable to Twitter (yes/no)
-* Shareable to Facebook (yes/no)
