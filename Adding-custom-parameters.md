@@ -17,10 +17,12 @@ To add custom parameters to XExtensionItem, simply follow these steps:
 * Create a new class in this directory that conforms to `XExtensionItemCustomParameters`, e.g. [`XExtensionItemTumblrParameters`](https://github.com/tumblr/XExtensionItem/blob/master/Pod/Classes/Custom/Tumblr/XExtensionItemTumblrParameters.h)
     * To conform to this protocol, your class will need to be serializable to and deserializable from an `NSDictionary`. [`XExtensionItemTypeSafeDictionaryValues`](https://github.com/tumblr/XExtensionItem/blob/master/Pod/Classes/XExtensionItemTypeSafeDictionaryValues.h) is a helper class that makes it easier to implement `initWithDictionary:` in a type-safe fashion.
 
-```objc
-@interface XExtensionItemYourServiceParameters
+Your class will look something like this:
 
-@property (nonatomic) NSString *someParameter;
+```objc
+@interface XExtensionItemYourServiceParameters <XExtensionItemCustomParameters>
+
+@property (nonatomic) NSString *someCustomParameter;
 
 @end
 ```
@@ -67,7 +69,7 @@ Now you can update your extension to consume the new custom parameters.
         XExtensionItemYourServiceParameters *yourCustomParameters = 
             [[XExtensionItemYourServiceParameters alloc] initWithDictionary:extensionItem.userInfo];
 
-        NSString *someCustomParameters = yourCustomParameters.someParameter;
+        NSString *someCustomParameter = yourCustomParameters.someCustomParameter;
     }
 }
 
