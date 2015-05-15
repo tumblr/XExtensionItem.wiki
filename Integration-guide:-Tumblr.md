@@ -13,8 +13,7 @@ Please see the [`XExtensionItemTumblrParameters`](https://github.com/tumblr/XExt
 Populating an instance and adding it to your item source can be done as follows:
 
 ```objc
-XExtensionItemSource *itemSource = [[XExtensionItemSource alloc] initWithURL:
-  [NSURL URLWithString:@"http://apple.com/ipad-air-2/"]];
+XExtensionItemSource *itemSource = [[XExtensionItemSource alloc] initWithURL:[NSURL URLWithString:@"http://apple.com/ipad-air-2/"]];
 itemSource.title = @"Apple";
 
 [itemSource addCustomParameters:
