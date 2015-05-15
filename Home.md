@@ -1,4 +1,6 @@
-Welcome to the XExtensionItem wiki! If you haven’t already, please read through the [README](https://github.com/tumblr/XExtensionItem/blob/master/README.md) which explains how to use XExtensionItem and gives an overview of the problem that the library is trying to solve.
+Welcome to the XExtensionItem wiki! 
+
+If you haven’t already, please read through the [README](https://github.com/tumblr/XExtensionItem/blob/master/README.md). It explains how to use XExtensionItem and gives an overview of the problem that the library is trying to solve.
 
 ## For extension developers
 
