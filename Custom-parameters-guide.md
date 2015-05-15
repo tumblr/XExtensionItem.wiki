@@ -55,6 +55,12 @@ explicit module YourService {
 
 * Submit a pull request with all of your changes.
 
+### Add an integration guide
+
+In addition to adding custom parameters, it can be helpful to document exactly how your extension consumes the attachments and generic parameters that are built-in to XExtensionItem. Here’s an [integration guide example for Tumblr](https://github.com/tumblr/XExtensionItem/wiki/Integration-guide:-Tumblr).
+
+If you write up a guide for your extension, please [create an issue](https://github.com/tumblr/XExtensionItem/issues/new) and we’ll be happy to add it.
+
 ## Consuming custom parameters in your share extension
 
 The custom parameters are stored in an `XExtensionItem` instance’s `userInfo` dictionary. Since your custom parameters class has an initializer that takes a dictionary, it’s easy to get your custom parameter values out of an extension item:
