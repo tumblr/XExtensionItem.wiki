@@ -1,4 +1,4 @@
-Custom parameters are an easy way for applications to pass metadata to your share extension. 
+XExtensionItem provides a way for extension developers to make it easy for applications to pass custom metadata to your share extension.
 
 To give an example, the Tumblr share extension accepts custom parameters that allow applications to optionally specify:
 
