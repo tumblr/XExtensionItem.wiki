@@ -35,11 +35,11 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>
     <tr>
         <td>tags</td>
-        <td><pre>tags</pre></td>
+        <td>tags</td>
     </tr>
     <tr>
         <td>Content source URL</td>
-        <td><pre>sourceURL</pre></td>
+        <td>sourceURL</td>
     </tr>
 </table>
 
@@ -53,11 +53,11 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>
     <tr>
         <td>title</td>
-        <td><pre>title</pre></td>
+        <td>title</td>
     </tr>
     <tr>
         <td>body</td>
-        <td><pre>attributedContentText</pre></td>
+        <td>attributedContentText</td>
     </tr>
 </table>
 
@@ -70,11 +70,11 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>
     <tr>
         <td>quote</td>
-        <td><pre>title</pre>, if exists, otherwise <pre>attributedContentText</pre></td>
+        <td>title, if exists, otherwise attributedContentText</td>
     </tr>
     <tr>
         <td>source</td>
-        <td><pre>attributedContentText</pre> if <pre>title</pre> exists</td>
+        <td>attributedContentText if title exists</td>
     </tr>
 </table>
 
@@ -87,7 +87,7 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>
     <tr>
         <td>body</td>
-        <td><pre>attributedContentText</pre></td>
+        <td>attributedContentText</td>
     </tr>
 </table>
 
@@ -100,15 +100,15 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>
     <tr>
         <td>title</td>
-        <td><pre>title</pre></td>
+        <td>title</td>
     </tr>
     <tr>
         <td>URL</td>
-        <td><pre>attachments</pre></td>
+        <td>attachments</td>
     </tr>
     <tr>
         <td>description</td>
-        <td><pre>attributedContentText</pre></td>
+        <td>attributedContentText</td>
     </tr>
 </table>
 
@@ -125,7 +125,7 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>    
     <tr>
         <td>caption</td>
-        <td><pre>attributedContentText</pre></td>
+        <td>attributedContentText</td>
     </tr>
 </table>
 
@@ -142,6 +142,6 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>       
     <tr>
         <td>caption</td>
-        <td><pre>attributedContentText</pre></td>
+        <td>attributedContentText</td>
     </tr>
 </table>
