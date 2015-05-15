@@ -10,11 +10,11 @@ To give an example, the Tumblr share extension accepts custom parameters that al
 
 To add custom parameters to XExtensionItem, simply follow these steps:
 
-1) Create a fork of the XExtensionItem repository.
+* Fork the XExtensionItem repository.
 
-2) Create a new directory under `XExtensionItem/Custom`, e.g. [`XExtensionItem/Custom/Tumblr`](https://github.com/tumblr/XExtensionItem/tree/master/XExtensionItem/Custom/Tumblr)
+* Create a new directory under `XExtensionItem/Custom`, e.g. [`XExtensionItem/Custom/Tumblr`](https://github.com/tumblr/XExtensionItem/tree/master/XExtensionItem/Custom/Tumblr)
 
-3) Create a new class in this directory that conforms to `XExtensionItemCustomParameters`, e.g. [`XExtensionItemTumblrParameters`](https://github.com/tumblr/XExtensionItem/blob/master/Pod/Classes/Custom/Tumblr/XExtensionItemTumblrParameters.h)
+* Create a new class in this directory that conforms to `XExtensionItemCustomParameters`, e.g. [`XExtensionItemTumblrParameters`](https://github.com/tumblr/XExtensionItem/blob/master/Pod/Classes/Custom/Tumblr/XExtensionItemTumblrParameters.h)
     * To conform to this protocol, your class will need to be serializable to and deserializable from an `NSDictionary`. [`XExtensionItemTypeSafeDictionaryValues`](https://github.com/tumblr/XExtensionItem/blob/master/Pod/Classes/XExtensionItemTypeSafeDictionaryValues.h) is a helper class that makes it easier to implement `initWithDictionary:` in a type-safe fashion.
 
 ```objc
@@ -25,7 +25,7 @@ To add custom parameters to XExtensionItem, simply follow these steps:
 @end
 ```
 
-4) Add a new subspec to the [Podspec](https://github.com/tumblr/XExtensionItem/blob/master/XExtensionItem.podspec.json), e.g. `XExtensionItem/Tumblr`. By default, all custom parameter classes are imported by applications that use XExtensionItem, but these subspecs allow developers to pick and choose if they’d prefer to only import some.
+* Add a new subspec to the [Podspec](https://github.com/tumblr/XExtensionItem/blob/master/XExtensionItem.podspec.json), e.g. `XExtensionItem/Tumblr`. By default, all custom parameter classes are imported by applications that use XExtensionItem, but these subspecs allow developers to pick and choose if they’d prefer to only import some.
 
 ```json
 {
@@ -37,7 +37,7 @@ To add custom parameters to XExtensionItem, simply follow these steps:
 }
 ```
 
-5) Update the module map. This is conceptually similar to subspecs but intended for developers who use the framework directly (e.g. via Carthage), rather than through CocoaPods.
+* Update the module map. This is conceptually similar to subspecs but intended for developers who use the framework directly (e.g. via Carthage), rather than through CocoaPods.
 
 ```
 // Exclude your custom file from the “core” module
@@ -49,9 +49,9 @@ explicit module YourService {
 }
 ```
 
-6) Add your extension to the README’s [Apps that use XExtensionItem](https://github.com/tumblr/XExtensionItem/tree/feature/carthage#apps-that-use-xextensionitem) section.
+* Add your extension to the README’s [Apps that use XExtensionItem](https://github.com/tumblr/XExtensionItem/tree/feature/carthage#apps-that-use-xextensionitem) section.
 
-7) Submit a pull request with all of your changes.
+* Submit a pull request with all of your changes.
 
 Now you can update your extension to consume the new custom parameters.
 
