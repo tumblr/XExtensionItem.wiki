@@ -6,7 +6,7 @@ To give an example, the Tumblr share extension accepts custom parameters that al
 * What the post’s custom URL path should be (e.g. the “pancakes” in http://bryan.io/post/116820149416/pancakes)
 * A Tumblr API consumer key (we use this to provide attribution, linking back to your application from the created post)
 
-## Steps
+## Adding custom parameters to XExtensionItem
 
 To add custom parameters to XExtensionItem, simply follow these steps:
 
@@ -55,7 +55,9 @@ explicit module YourService {
 
 * Submit a pull request with all of your changes.
 
-Now you can update your extension to consume the new custom parameters.
+## Consuming custom parameters in your share extension
+
+The custom parameters are stored in an `XExtensionItem` instance’s `userInfo` dictionary. Since your custom parameters class has an initializer that takes a dictionary, it’s easy to get your custom parameter values out of an extension item:
 
 ```objc
 @implemention YourExtensionViewController
