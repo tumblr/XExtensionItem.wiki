@@ -11,11 +11,11 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>tags</td>
-        <td>`tags`</td>
+        <td><pre>tags</pre></td>
     </tr>
     <tr>
         <td>Content source URL</td>
-        <td>`sourceURL`</td>
+        <td><pre>sourceURL</pre></td>
     </tr>
 </table>
 
@@ -29,11 +29,11 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>title</td>
-        <td>`title`</td>
+        <td><pre>title</pre></td>
     </tr>
     <tr>
         <td>body</td>
-        <td>`attributedContentText`</td>
+        <td><pre>attributedContentText</pre></td>
     </tr>
 </table>
 
@@ -46,7 +46,7 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>body</td>
-        <td>`attributedContentText`</td>
+        <td><pre>attributedContentText</pre></td>
     </tr>
 </table>
 
@@ -59,15 +59,15 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>title</td>
-        <td>`title`</td>
+        <td><pre>title</pre></td>
     </tr>
     <tr>
         <td>URL</td>
-        <td>`attachments`</td>
+        <td><pre>attachments</pre></td>
     </tr>
     <tr>
         <td>description</td>
-        <td>`attributedContentText`</td>
+        <td><pre>attributedContentText</pre></td>
     </tr>
 </table>
 
@@ -80,11 +80,11 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>photo</td>
-        <td>`attachments`</td>
+        <td>Attachments</td>
     </tr>    
     <tr>
         <td>caption</td>
-        <td>`attributedContentText`</td>
+        <td><pre>attributedContentText</pre></td>
     </tr>
 </table>
 
@@ -97,10 +97,10 @@ This would be useful to application developers who want to ensure that they’re
     </tr>
     <tr>
         <td>video</td>
-        <td>`attachments`</td>
+        <td>Attachments</td>
     </tr>       
     <tr>
         <td>caption</td>
-        <td>`attributedContentText`</td>
+        <td><pre>attributedContentText</pre></td>
     </tr>
 </table>
