@@ -10,7 +10,7 @@ To give an example, the Tumblr share extension accepts custom parameters that al
 
 To add custom parameters to XExtensionItem, simply follow these steps:
 
-* Fork the XExtensionItem repository.
+* Fork the XExtensionItem repository
 
 * Create a new directory under `XExtensionItem/Custom`, e.g. [`XExtensionItem/Custom/Tumblr`](https://github.com/tumblr/XExtensionItem/tree/master/XExtensionItem/Custom/Tumblr)
 
