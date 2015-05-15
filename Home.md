@@ -10,5 +10,5 @@ Welcome to the XExtensionItem wiki! If you haven’t already, please read throug
 
 Understand exactly how the following extensions consume XExtensionItem input:
 
-* [Tumblr](https://github.com/tumblr/XExtensionItem/wiki/Integration-guide:-Tumblr)
+* **[Tumblr](https://github.com/tumblr/XExtensionItem/wiki/Integration-guide:-Tumblr)**
 
