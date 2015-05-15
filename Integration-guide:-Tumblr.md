@@ -1,6 +1,29 @@
-A rough pass at defining how [XExtensionItem]() parameters could theoretically map to Tumblr post fields. 
+Describes how XExtensionItem parameters map to fields in the Tumblr share extension. 
 
-This would be useful to application developers who want to ensure that they’re structuring the data being passing to the Tumblr iOS share extension in a way that the extension expects it. 
+# Custom parameters
+
+Tumblr supports the following custom parameters:
+
+* Custom URL path component
+* Requested post type
+* Consumer key
+
+Please see the [`XExtensionItemTumblrParameters`](https://github.com/tumblr/XExtensionItem/blob/master/XExtensionItem/Custom/Tumblr/XExtensionItemTumblrParameters.h) header documentation for details about each.
+
+Populating an instance and adding it to your item source can be done as follows:
+
+```objc
+XExtensionItemSource *itemSource = [[XExtensionItemSource alloc] initWithURL:
+  [NSURL URLWithString:@"http://apple.com/ipad-air-2/"]];
+itemSource.title = @"Apple";
+
+[itemSource addCustomParameters:
+ [[XExtensionItemTumblrParameters alloc] initWithCustomURLPathComponent:@"want-this-for-xmas"
+                                                      requestedPostType:XExtensionItemTumblrPostTypeLink
+                                                            consumerKey:@"YOUR_CONSUMER_KEY_HERE"]];
+```
+
+# Generic parameters
 
 ## All posts
 
