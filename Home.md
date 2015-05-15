@@ -14,3 +14,4 @@ Understand exactly how the following extensions consume XExtensionItem input:
 
 * **[Tumblr](https://github.com/tumblr/XExtensionItem/wiki/Integration-guide:-Tumblr)**
 
+Please [create an issue](https://github.com/tumblr/XExtensionItem/issues/new) if you’d like a guide for your extension to be added.
