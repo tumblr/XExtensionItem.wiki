@@ -4,14 +4,14 @@ If you haven’t already, please read through the [README](https://github.com/tu
 
 ## For extension developers
 
-* **[Custom parameters guide](https://github.com/tumblr/XExtensionItem/wiki/Custom-parameters-guide)**: learn how to add support for your specific extension to XExtensionItem
+* **[Custom Parameters Guide](https://github.com/tumblr/XExtensionItem/wiki/Custom-Parameters-Guide)**: learn how to add support for your specific extension to XExtensionItem
 
 ## For application developers
 
-### Integration guides
+### Integration Guides
 
 Understand exactly how the following extensions consume XExtensionItem input:
 
-* **[Tumblr](https://github.com/tumblr/XExtensionItem/wiki/Integration-guide:-Tumblr)**
+* **[Tumblr](https://github.com/tumblr/XExtensionItem/wiki/Integration-Guide:-Tumblr)**
 
 Please [create an issue](https://github.com/tumblr/XExtensionItem/issues/new) if you’d like a guide for your extension to be added.
