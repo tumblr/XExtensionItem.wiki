@@ -61,6 +61,23 @@ XExtensionItem’s attachments and built-in parameters map to Tumblr post fields
     </tr>
 </table>
 
+## Quote posts
+
+<table>
+    <tr>
+        <th>Tumblr field</th>
+        <th>XExtensionItem parameter</th>
+    </tr>
+    <tr>
+        <td>quote</td>
+        <td><pre>title</pre>, if exists, otherwise <pre>attributedContentText</pre></td>
+    </tr>
+    <tr>
+        <td>source</td>
+        <td><pre>attributedContentText</pre> if <pre>title</pre> exists</td>
+    </tr>
+</table>
+
 ## Chat posts
 
 <table>
