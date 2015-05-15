@@ -27,7 +27,7 @@ Your class will look something like this:
 @end
 ```
 
-* Add a new subspec to the [Podspec](https://github.com/tumblr/XExtensionItem/blob/master/XExtensionItem.podspec.json), e.g. `XExtensionItem/Tumblr`. By default, all custom parameter classes are imported by applications that use XExtensionItem, but these subspecs allow developers to pick and choose if they’d prefer to only import some.
+* Add a new subspec to the [Podspec](https://github.com/tumblr/XExtensionItem/blob/master/XExtensionItem.podspec.json), e.g. `XExtensionItem/Tumblr`. By default, all custom parameter classes are imported by applications that use XExtensionItem, but these subspecs allow application developers to pick and choose if they’d prefer to only import some.
 
 ```json
 {
