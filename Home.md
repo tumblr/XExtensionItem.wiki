@@ -2,7 +2,7 @@ Welcome to the XExtensionItem wiki! If you haven’t already, please read throug
 
 ## For extension developers
 
-* **[Custom parameters guide](https://github.com/tumblr/XExtensionItem/wiki/Custom-parameters-guide):** Learn how to add support for your specific extension to XExtensionItem
+* **[Custom parameters guide](https://github.com/tumblr/XExtensionItem/wiki/Custom-parameters-guide)**: learn how to add support for your specific extension to XExtensionItem
 
 ## For application developers
 
