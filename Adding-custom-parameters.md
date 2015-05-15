@@ -66,10 +66,12 @@ The custom parameters are stored in an `XExtensionItem` instance’s `userInfo` 
     [super viewDidLoad];
 
     for (NSExtensionItem *inputItem in self.extensionContext.inputItems) {
-        XExtensionItem *extensionItem = [[XExtensionItem alloc] initWithExtensionItem:inputItem];
+        XExtensionItem *extensionItem = 
+            [[XExtensionItem alloc] initWithExtensionItem:inputItem];
 
         XExtensionItemYourServiceParameters *yourCustomParameters = 
-            [[XExtensionItemYourServiceParameters alloc] initWithDictionary:extensionItem.userInfo];
+            [[XExtensionItemYourServiceParameters alloc] initWithDictionary:
+             extensionItem.userInfo];
 
         NSString *someCustomParameter = yourCustomParameters.someCustomParameter;
     }
