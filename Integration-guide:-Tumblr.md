@@ -1,4 +1,4 @@
-Describes how XExtensionItem parameters map to fields in the Tumblr share extension. 
+The Tumblr share extension uses XExtensionItem to parse incoming data. This guide explains how applications can use XExtensionItem to pass their data in a format that the Tumblr share extension expects.
 
 # Custom parameters
 
@@ -22,7 +22,9 @@ itemSource.title = @"Apple";
                                                             consumerKey:@"YOUR_CONSUMER_KEY_HERE"]];
 ```
 
-# Generic parameters
+# Attachments and built-in parameters
+
+XExtensionItem’s attachments and built-in parameters map to Tumblr post fields in the following way:
 
 ## All posts
 
